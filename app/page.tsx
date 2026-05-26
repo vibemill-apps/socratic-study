@@ -143,7 +143,7 @@ export default function ChatPage() {
   return (
     <div className="flex flex-col h-[100dvh] max-w-2xl mx-auto bg-white">
       {/* Header */}
-      <header className="flex items-center gap-3 px-4 py-3 border-b border-gray-200 bg-white">
+      <header className="flex items-center gap-2 px-4 py-3 border-b border-gray-200 bg-white">
         <div className="w-10 h-10 rounded-full bg-indigo-100 flex items-center justify-center text-lg font-bold text-indigo-700">
           S
         </div>
