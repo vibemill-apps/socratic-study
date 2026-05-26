@@ -42,3 +42,4 @@ export const SUGGESTED_PROMPTS = [
   "Help me understand supply and demand elasticity",
   "What's the difference between mitosis and meiosis?",
 ];
+// fix later
